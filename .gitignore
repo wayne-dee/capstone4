@@ -1,0 +1,28 @@
+# Compiled TypeScript output
+*.js
+!jest.config.js
+!lambda/**/*.js
+*.d.ts
+*.js.map
+
+# CDK output
+cdk.out/
+.cdk.staging/
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+
+# Environment files — never commit credentials
+.env
+.env.*
+*.pem
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/settings.json
+.idea/
