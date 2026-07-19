@@ -57,10 +57,10 @@ class WorkflowStage extends cdk.Stage {
 // ══════════════════════════════════════════════════════════════════════════
 
 // ── ⚠️  UPDATE THESE THREE VALUES BEFORE DEPLOYING ── ────────────────────
-const GITHUB_OWNER = 'YOUR_GITHUB_USERNAME';   // e.g. 'jdoe'
-const GITHUB_REPO  = 'YOUR_REPO_NAME';          // e.g. 'capstone4'
+const GITHUB_OWNER = 'wayne-dee';   // e.g. 'jdoe'
+const GITHUB_REPO  = 'capstone4';          // e.g. 'capstone4'
 const CODESTAR_CONNECTION_ARN =
-  'arn:aws:codestar-connections:us-east-1:123456789012:connection/YOUR_CONNECTION_ID';
+  'arn:aws:codeconnections:us-east-1:678336996524:connection/19524a2f-8ad9-479f-9477-0ad9488e48a4';
 // ─────────────────────────────────────────────────────────────────────────
 
 export class PipelineStack extends cdk.Stack {
